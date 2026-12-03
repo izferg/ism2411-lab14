@@ -6,3 +6,5 @@ Izabella Ferguson
 
 ```bash
 python clean.py
+
+M14 Lab checkpoint- capstone_izabellaferguson.py
